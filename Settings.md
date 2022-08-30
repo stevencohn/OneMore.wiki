@@ -68,7 +68,7 @@ Each engine needs a unique name and a URL pattern. The URL pattern must contains
 | ---- | ----------- |
 | Bing           | https://www.bing.com/search?q={0} |
 | Google         | https://www.google.com/search?q={0} |
-| Google Books   | https://www.google.com/search?q={0} |
+| Google Books   | https://books.google.com/search?q={0} |
 | Google Scholar | https://scholar.google.com/scholar?q={0} |
 | Duck Duck Go   | https://duckduckgo.com/?q={0} |
 | Dictionary.com | https://www.dictionary.com/browse/{0}?s=t
