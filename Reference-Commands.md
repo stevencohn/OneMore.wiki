@@ -12,6 +12,9 @@ text in that footnote to your heart's desire. Text colors are based on the page 
 Note that footnotes are hyperlinked so you jump from the content body down to the text
 of a footnote or back up again to the content that references a particular footnote.
 
+Note also that you cannot use hard carriage returns within the text of a footnote (Enter).
+Instead, use soft carriage returns (Shift+Enter) to insert line breaks and empty lines.
+
 ## Create Page Map
 Generates a report showing all pages that contain links to other pages. This can be
 scope to the current section, current notebook, or all notebooks. The report is produced
