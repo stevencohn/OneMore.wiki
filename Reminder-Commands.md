@@ -32,3 +32,6 @@ The task detail table is accompanied by a title with a _refresh_ link. Click thi
 * Reminders are linked to OneNote paragraphs. Internally, OneNote assigns an ID to each paragraph. Unfortunately, those IDs are ephemeral, generated on each machine on which you view the page at the time the page is viewed. This means that the ID for a particular paragraph changes based on the machine used to view it. This also means that a reminder created on one machine can't be managed or notified on a another machine that shares the same notebook. This is a limitation in the way OneNote works. OneMore could work around this but the solution would be highly inefficient and affect performance of OneNote and possibly your computer.
 
 * OneMore will scan alls reminders and send notification immediately after OneNote is started. It will then continue to scan once every five minutes. You may start to see notification for a particular reminder every five minutes however this will become once every 10 minutes, then once every hour, and then once every 12 hours based on how long you have OneNote running. This simple progressive schedule is to avoid being overwhelmed when continuing to dismiss a reminder.
+
+## Strikethrough Completed To Do Tags
+Toggles strikethrough text next to all completed/incompleted tags
