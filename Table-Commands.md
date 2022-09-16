@@ -96,5 +96,5 @@ simple math formula such as `123` or `22.5 * pi` or it could be a cell range suc
 The _criteria_ can be a numeric value such as `123` or `45.66`; it can be a boolean, `true` or `false`,
 in which case it will look for checkbox tags in each cell and will ignore all other content in
 the cells; or it can be a simple string match such as `abc` and note that quotes are not allowed.
-Additionally, three operators are allowed for numeric and string matches: `<`, `>`, and `!', again
+Additionally, three operators are allowed for numeric and string matches: `<`, `>`, and `!`, again
 quotes are not allowed.
