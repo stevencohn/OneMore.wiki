@@ -62,25 +62,31 @@ See also OneNote's
 |             | Paste Rich Text               | Ctrl + Alt + V
 |             | To uppercase                  | Ctrl + Shift + Alt + U
 |             | To lowercase                  | Ctrl + Shift + U
-|             | Increase font size<sup>1</sup>            | Ctrl + Alt + Plus
+|             | Increase font size<sup>1</sup> | Ctrl + Alt + Plus
 |             | Decrease font size            | Ctrl + Alt + Minus
-| [Footnotes](../wiki/Reference-Commands) | Add footnote | Ctrl + Alt + F
+| [References](../wiki/Reference-Commands) | Add footnote | Ctrl + Alt + F
+|             | Copy Link to Page             | 
+|             | Copy Link to Paragraph        | 
 |             | Remove footnote               | Ctrl + Shift + F
 | [Search](../wiki/Search-Commands) | Search and Replace | Ctrl + H
-|             | Search and Move/Copy          | Alt + F
+|             | Search and Move/Copy          | 
 |             | Tag page                      | Alt + T
 |             | Find tagged pages             | Ctrl + Alt + T
 | [Snippets](../wiki/Snippets-Commands) | Insert Code Block | F6
-|             | Insert horizontal line        | Shift + Alt + Minus
-|             | Insert double horizontal line | Shift + Alt + Equals
+|             | Insert horizontal line        | Shift + Alt + F11
+|             | Insert double horizontal line | Shift + Alt + F12
 |             | Insert Sortable Date          | Ctrl + Shift + D
+|             | Insert Sortable Date and Time | Ctrl + Shift + Alt + D
+|             | Insert Text Box               | 
 | [Tables](../wiki/Table-Commands) | Add/Edit formula | F5
 |             | Recalculate formulas          | Shift + F5
 |             | Fill Down                     | Ctrl + D
 | [Extras](../wiki/Extra-Commands) | Add or Update Reminder | F8
 |             | Start Timer                   | Alt + F2
-|             | Insert Timer Value            | F2
-| [Tools](../wiki/Tools) | Show XML | Ctrl + Shift + Alt + X
+|             | Insert Timer Value            | 
+| [Tools](../wiki/Tools) | Calendar | F2
+|             | Choose Favorite               | Alt + F
+|             | Show XML                      | Ctrl + Shift + Alt + X
 |             | Dump diagnostic info to log   | Shift + F8
 |             | Clear the diagnostic log file | Ctrl + F8
 
