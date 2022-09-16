@@ -39,6 +39,3 @@ Starts and opens a visual timer. This small window will first appear in the uppe
 > ![Timer](images/TimerWindow.png)
 
 The current value shown in the timer window can easily be inserted into the body of the open page by using the Insert Timer command.
-
-## Strikethrough Completed To Do Tags
-Toggles strikethrough text next to all completed/incompleted tags
