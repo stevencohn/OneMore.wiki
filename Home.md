@@ -84,7 +84,7 @@ See also OneNote's
 | [Extras](../wiki/Extra-Commands) | Add or Update Reminder | F8
 |             | Start Timer                   | Alt + F2
 |             | Insert Timer Value            | 
-| [Tools](../wiki/Tools) | Calendar | F2
+| [Tools](../wiki/File-Commands-and-Tools) | Calendar | F2
 |             | Choose Favorite               | Alt + F
 |             | Show XML                      | Ctrl + Shift + Alt + X
 |             | Dump diagnostic info to log   | Shift + F8
