@@ -28,6 +28,9 @@ Import Word (.docx), PowerPoint (.pptx), Markdown (.md), OneNote (.one), or XML 
 
 > ![Import Dialog](images/Import.png)
 
+You can import multiple Word, PowerPoint, or Markdown files by using a wildcard in the name, for example `C:\docs\January*.md`.
+Each file will be imported as a separate page; the _Append_ option is not available when importing using wildcards.
+
 ## Import Web Page
 Imports the content of a Web page given its URL. The content can be added as a new page in the current section, as a new child page of the current page, or appended to the content of the current page. Can run in one of two modes. By default, the page is imported as HTML and "optimized" by OneNote, meaning that styles are generally not preserved due to the inherent limitations of OneNote.
 
