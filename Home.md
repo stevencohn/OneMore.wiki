@@ -9,10 +9,12 @@ OneMore is an add-in for Microsoft OneNote 2019/2021 that adds powerful yet simp
 
 *Want more from OneMore? OneMore has more...* Click the pages on the right to discover all the gritty details ---->
 
-![Screenshot](images/Screenshot.png)
+## Screenshots
 
-### The new Calendar app
-![Calendar](images/Calendar.png)
+| Some of the OneMore menus | The OneMore Calendar |
+|---|---|
+| ![screenshot](images/Screenshot.png) | ![Calendar](images/Calendar.png) |
+_Click an image to enlarge_
 
 ### Minimum Prerequisites
 * Developed for Windows 10
