@@ -55,41 +55,51 @@ commands also have their own key bindings. These default bindings can be customi
 See also OneNote's 
 [built-in keyboard shortcuts here](https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-onenote-44b8b3f4-c274-4bcc-a089-e80fdcc87950)
 
-| Category    | Command                       | Key Binding |
-| ----------- | ----------------------------- | ----------- |
-|             | Replay Last Command           | Alt + Shift + R
-| [Editing](../wiki/Edit-Commands) | No Spell Check | F4
-|             | Rotating Highlighter          | Ctrl + Shift + H
-|             | Paste as Text                 | Ctrl + Shift + V
-|             | Paste Rich Text               | Ctrl + Alt + V
-|             | To uppercase                  | Ctrl + Shift + Alt + U
-|             | To lowercase                  | Ctrl + Shift + U
-|             | Increase font size<sup>1</sup> | Ctrl + Alt + Plus
-|             | Decrease font size            | Ctrl + Alt + Minus
-| [References](../wiki/Reference-Commands) | Add footnote | Ctrl + Alt + F
-|             | Copy Link to Page             | 
-|             | Copy Link to Paragraph        | 
-|             | Remove footnote               | Ctrl + Shift + F
-| [Search](../wiki/Search-Commands) | Search and Replace | Ctrl + H
-|             | Search and Move/Copy          | 
-|             | Tag page                      | Alt + T
-|             | Find tagged pages             | Ctrl + Alt + T
-| [Snippets](../wiki/Snippets-Commands) | Insert Code Block | F6
-|             | Insert horizontal line        | Shift + Alt + F11
-|             | Insert double horizontal line | Shift + Alt + F12
-|             | Insert Sortable Date          | Ctrl + Shift + D
-|             | Insert Sortable Date and Time | Ctrl + Shift + Alt + D
-|             | Insert Text Box               | 
-| [Tables](../wiki/Table-Commands) | Add/Edit formula | F5
-|             | Recalculate formulas          | Shift + F5
-|             | Fill Down                     | Ctrl + D
-| [Extras](../wiki/Extra-Commands) | Add or Update Reminder | F8
-|             | Start Timer                   | Alt + F2
-|             | Insert Timer Value            | 
-| [Tools](../wiki/File-Commands-and-Tools) | Calendar | F2
-|             | Choose Favorite               | Alt + F
-|             | Show XML                      | Ctrl + Shift + Alt + X
-|             | Dump diagnostic info to log   | Shift + F8
-|             | Clear the diagnostic log file | Ctrl + F8
+| Category | Command | Key Binding |
+| -------- | ------- | ----------- |
+|  | Replay Last Command | Shift + Alt + R |
+| [Editing](../wiki/Edit-Commands) | Decrease Font Size | Ctrl + Alt + OemMinus |
+|  | Disable Spell Check | F4 |
+|  | Increase Font Size<sup>1</sup> | Ctrl + Alt + Oemplus |
+|  | Paste and Keep Text Only | Ctrl + Shift + V |
+|  | Paste Rich Text | Ctrl + Alt + V |
+|  | Rotating Highlighter | Ctrl + Shift + H |
+|  | To lowercase | Ctrl + Shift + U |
+|  | To UPPERCASE | Ctrl + Shift + Alt + U |
+| [Extras](../wiki/Extra-Commands) | Add or Update Reminders | F8 |
+|  | Insert Timer | F2 |
+|  | Start Timer | Alt + F2 |
+| [References](../wiki/Reference-Commands) | Add Footnote | Ctrl + Alt + F |
+|  | Copy Link to Page |  |
+|  | Copy Link to Paragraph |  |
+|  | Remove Footnote | Ctrl + Shift + F |
+| [Search](../wiki/Search-Commands) | Find Tagged Pages | Ctrl + Alt + T |
+|  | Search and Copy/Move |  |
+|  | Search and Replace | Ctrl + H |
+|  | Tag Page | Alt + T |
+| [Snippets](../wiki/Snippets-Commands) | Code block | F6 |
+|  | Double Horizontal Line | Shift + Alt + F12 |
+|  | Expand Snippet From Name | Alt + F3 |
+|  | Horizontal Line | Shift + Alt + F11 |
+|  | Sortable Date | Ctrl + Shift + D |
+|  | Sortable Date with Time | Ctrl + Shift + Alt + D |
+|  | Text Box |  |
+| [Styles](../wiki/Custom-Styles-and-Favorites) | Apply Style 1 | Ctrl + Shift + Alt + D1 |
+|  | Apply Style 2 | Ctrl + Shift + Alt + D2 |
+|  | Apply Style 3 | Ctrl + Shift + Alt + D3 |
+|  | Apply Style 4 | Ctrl + Shift + Alt + D4 |
+|  | Apply Style 5 | Ctrl + Shift + Alt + D5 |
+|  | Apply Style 6 | Ctrl + Shift + Alt + D6 |
+|  | Apply Style 7 | Ctrl + Shift + Alt + D7 |
+|  | Apply Style 8 | Ctrl + Shift + Alt + D8 |
+|  | Apply Style 9 | Ctrl + Shift + Alt + D9 |
+| [Tables](../wiki/Table-Commands) | Add Formula | F5 |
+|  | Fill Down | Ctrl + D |
+|  | Recalculate Formula | Shift + F5 |
+| [Tools](../wiki/File-Commands-and-Tools) | Calendar |  |
+|  | Choose Favorite | Alt + F |
+|  | Clear Log File | Ctrl + F8 |
+|  | Dump Diagnostics to Log | Shift + F8 |
+|  | Show XML | Ctrl + Shift + Alt + X |
 
 <sup>1</sup>Disabled for FIGS and UK input keyboards
