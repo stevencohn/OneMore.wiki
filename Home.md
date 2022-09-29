@@ -26,13 +26,16 @@ _Click an image to enlarge_
 Tested recently with Windows 10 2004 (19041.450), VS2019, and OneNote 2019/O365
 
 ### How to Install
-1. Close OneNote if it is currently running
-2. Download the [latest installer from here](https://github.com/stevencohn/OneMore/releases/latest)
-3. Right-click the downloaded installer msi and choose Properties, then tick the Unblock box and click OK
-4. Run the installer
-5. Run OneNote and enjoy
+Complete installation instructions are available on [the OneMore home page](https://github.com/stevencohn/OneMore#install).
 
 If you have issues, see the quick [trouble shooting guide](Troubleshooting). If that doesn't solve your issue then please [submit a new ticket](https://github.com/stevencohn/OneMore/issues/new/choose).
+
+<a name="pallett"></a>
+## Command Pallett
+OneMore has its own command pallett from which you can quickly access (almost) all of its commands by name. To open the command pallet,
+press Ctrl+Shift+P. (This will be customizable in Settings in a later release.)
+
+![OneMore Command Pallett](images/CommandPallett.png)
 
 <a name="ctxmenus"></a>
 ## Extended Context Menus
