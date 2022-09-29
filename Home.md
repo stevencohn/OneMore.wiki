@@ -36,7 +36,7 @@ are accessible via standard Office accelerator keys as shown here
 
 <img src="images/AccKeys.png" width="200" />
 
-
+Keys are as follows:
 * Alt+H + ST -- to access the Custom Styles drop down
 * Alt+H + SF -- to access the Favorites drop down
 * Alt+H + SS -- to access the Snippets drop down
