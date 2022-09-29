@@ -30,6 +30,17 @@ Complete installation instructions are available on [the OneMore home page](http
 
 If you have issues, see the quick [trouble shooting guide](Troubleshooting). If that doesn't solve your issue then please [submit a new ticket](https://github.com/stevencohn/OneMore/issues/new/choose).
 
+## Accelerator Keys
+Once installed, OneMore appears as a set of large buttons on the Home tab of the OneNote fluent ribbon. These buttons
+are accessible via standard Office accelerator keys as shown here
+
+![OneMore Accelerator Keys](images/AccKeys.png)
+
+* Alt+H + ST -- to access the Custom Styles drop down
+* Alt+H + SF -- to access the Favorites drop down
+* Alt+H + SS -- to access the Snippets drop down
+* Alt+H + SM -- to access the OneMore main menu
+
 <a name="pallett"></a>
 ## Command Pallett
 OneMore has its own command pallett from which you can quickly access (almost) all of its commands by name. To open the command pallet,
