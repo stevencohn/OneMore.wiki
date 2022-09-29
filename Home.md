@@ -34,7 +34,7 @@ If you have issues, see the quick [trouble shooting guide](Troubleshooting). If 
 Once installed, OneMore appears as a set of large buttons on the Home tab of the OneNote fluent ribbon. These buttons
 are accessible via standard Office accelerator keys as shown here
 
-![OneMore Accelerator Keys](images/AccKeys.png)
+<img src="images/AccKeys.png" width="150" />
 
 * Alt+H + ST -- to access the Custom Styles drop down
 * Alt+H + SF -- to access the Favorites drop down
