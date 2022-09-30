@@ -72,8 +72,8 @@ See also OneNote's
 
 | Category | Command | Key Binding |
 | -------- | ------- | ----------- |
-|  | Replay Last Command | Shift + Alt + R |
 |  | Open Command Pallett | Ctrl + Shift + P |
+|  | Replay Last Command | Shift + Alt + R |
 | [Editing](../wiki/Edit-Commands) | Decrease Font Size | Ctrl + Alt + OemMinus |
 |  | Disable Spell Check | F4 |
 |  | Increase Font Size<sup>1</sup> | Ctrl + Alt + Oemplus |
