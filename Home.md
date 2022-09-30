@@ -45,7 +45,7 @@ Keys are as follows:
 <a name="pallett"></a>
 ## Command Pallett
 OneMore has its own command pallett from which you can quickly access (almost) all of its commands by name. To open the command pallet,
-press Ctrl+Shift+P. (This will be customizable in Settings in a later release.)
+press Ctrl+Shift+P.
 
 <img src="images/CommandPallett.png" width="400" />
 
