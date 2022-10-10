@@ -21,7 +21,7 @@ Styles command, the Table of Contents command, or any commands that look for cus
 
 ## Office Black Theme and Custom Page Background
 
-By default, OneNote lets you select from a light, pastel pallet for page backgrounds but it
+By default, OneNote lets you select from a light, pastel palette for page backgrounds but it
 if you change the Office theme to _Black_ then it does a fairly decent job of colorizing your
 content and the OneMore custom styles work just fine. 
 
