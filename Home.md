@@ -42,12 +42,12 @@ Keys are as follows:
 * Alt+H + SS -- to access the Snippets drop down
 * Alt+H + SM -- to access the OneMore main menu
 
-<a name="pallettte"></a>
-## Command Pallette
-OneMore has its own command pallette from which you can quickly access (almost) all of its commands by name. To open the command pallette,
+<a name="palettte"></a>
+## Command Palette
+OneMore has its own command palette from which you can quickly access (almost) all of its commands by name. To open the command palette,
 press Ctrl+Shift+P.
 
-<img src="images/CommandPallett.png" width="400" />
+<img src="images/CommandPalette.png" width="400" />
 
 <a name="ctxmenus"></a>
 ## Extended Context Menus
@@ -72,7 +72,7 @@ See also OneNote's
 
 | Category | Command | Key Binding |
 | -------- | ------- | ----------- |
-|  | Open Command Pallette | Ctrl + Shift + P |
+|  | Open Command Palette | Ctrl + Shift + P |
 |  | Replay Last Command | Shift + Alt + R |
 | [Editing](../wiki/Edit-Commands) | Decrease Font Size | Ctrl + Alt + OemMinus |
 |  | Disable Spell Check | F4 |
