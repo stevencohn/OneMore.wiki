@@ -80,6 +80,9 @@ to which you can add content.
 
 > ![Collapsable Section](images/Expand.jpg)
 
+> Please note that while this collapsible widget is a built-in OneNote feature, it can cause
+> OneNote to freeze and become unresponsive when used on very large pages. 
+
 ## Status Labels
 
 Insert colored status labels similar to the Status macros found in Confluence. These
