@@ -13,6 +13,13 @@ Removes all author information from the current page
 Removes citations that OneNote auto-generates when you paste screen clipping and parts 
 of Web pages into OneNote, for example `From <https://www....`
 
+## Remove Duplicate Pages
+Analyzes the current section, notebook, or selected notebooks, looking for duplicate and empty
+pages and presents a dialog from which you can view and cherry pick pages to delete.
+
+Deleted pages are moved to the notebook recycle bin from which they can be recovered if
+necessary.
+
 ## Remove Empty Paragraph and Headers
 Removes empty headings with no content and "extra" empty lines between paragraphs, e.g.,
 two or more lines compressed down to one line.
