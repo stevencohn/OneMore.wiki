@@ -71,6 +71,8 @@ Inserts an information box or warning box with fully customizable headers and co
 These snippets are actually just nested tables. Text colors are based on the [page background
 color](#dark).
 
+To surround content already on the page, select the content before invoking one of these commands. 
+
 > ![Info Box  es](images/InfoBoxes.jpg)
 
 ## Expand/Collapse
