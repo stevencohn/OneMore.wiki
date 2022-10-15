@@ -27,6 +27,10 @@ This menu is only visible if you've configured Office with two or more proofing 
 
 Sets the proofing language of selected text or the entire page to the chosen language. This can be added to the context menu.
 
+## Copy as Markdown
+Copies the page or the selected content on a page as markdown. This is copied to the system clipboard from which it can
+be pasted into another application that understand markdown such as Obsidian.
+
 ## Increase Font Size (Ctrl + Alt + Plus)
 Increases the font size of all text on the entire page. To increase the font size of selected text, use the built-in OneNote shortcut Ctrl+Shift+>
 

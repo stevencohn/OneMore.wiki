@@ -23,6 +23,19 @@ Other Technical Articles
 1. The class should derive from the Command class and be marked _internal_
 1. The class should have a public constructor
 1. The class should have a public entry point method such as Execute()
+   1. Exmaple:
+
+      ```csharp
+      internal class CopyAsMarkdownCommand : Command
+      {
+          public CopyAsMarkdownCommand()
+          {
+          }
+          public override async Task Execute(params object[] args)
+          {
+          }
+      }
+      ```
 1. Add a new method to the AddinCommands.cs file to invoke the command
    1. The name should be derived from the class, replacing Command with Cmd such as TrimCmd
 

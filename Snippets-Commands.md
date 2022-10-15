@@ -71,6 +71,8 @@ Inserts an information box or warning box with fully customizable headers and co
 These snippets are actually just nested tables. Text colors are based on the [page background
 color](#dark).
 
+To surround content already on the page, select the content before invoking one of these commands. 
+
 > ![Info Box  es](images/InfoBoxes.jpg)
 
 ## Expand/Collapse
@@ -79,6 +81,9 @@ secondary or sensitive information on your page. This snippet includes a single-
 to which you can add content.
 
 > ![Collapsable Section](images/Expand.jpg)
+
+> Please note that while this collapsible widget is a built-in OneNote feature, it can cause
+> OneNote to freeze and become unresponsive when used on very large pages. 
 
 ## Status Labels
 
