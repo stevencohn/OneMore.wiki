@@ -15,10 +15,13 @@ of Web pages into OneNote, for example `From <https://www....`
 
 ## Remove Duplicate Pages
 Analyzes the current section, notebook, or selected notebooks, looking for duplicate and empty
-pages and presents a dialog from which you can view and cherry pick pages to delete.
+pages and presents a dialog from which you can view and cherry pick pages to delete. Deleted pages
+are moved to the notebook recycle bin from which they can be recovered if necessary.
 
-Deleted pages are moved to the notebook recycle bin from which they can be recovered if
-necessary.
+The _Text_ analyzer will only compare text content on the page. The _XML_ analyzers will look
+at the full XML representation of the page, including images and names of attachments. The
+_Distance_ quantifier indicates how close two pages are - the smaller the number, the closer
+or more similar they are.
 
 ## Remove Empty Paragraph and Headers
 Removes empty headings with no content and "extra" empty lines between paragraphs, e.g.,
