@@ -75,7 +75,7 @@ However, if a 32-bit installer is needed, use the provided build.ps1 script with
 This script can be run in three modes:
 
 * `.\build.ps1 86` - builds just the x86 installer
-* `.\build.ps1 64` - builds just the x64 installer
+* `.\build.ps1 64` - builds just the x64 installer; this is the default if no arguments are provided
 * `.\build.ps1 -both` - builds both the x86 and the x64 installers
 
 Prior to running build.ps1, you must first configure your machine to enable VS to build vdproj projects
