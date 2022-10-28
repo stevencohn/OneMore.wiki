@@ -71,24 +71,19 @@ The setup project is configured to generate a 64-bit Windows installer with the 
 very few, if any, 32-bit machines still in use out there. But this 64-bit installer is customized to
 support both 64-bit and 32-bit installs of OneNote. So one installer to rule them all!
 
-However, if a 32-bit installer is needed, it can be built in one of two ways
+However, if a 32-bit installer is needed, use the provided build.ps1 script with the `86` argument.
+This script can be run in three modes:
 
-1. Change the TargetPlatform property of the Setup project from x64 to x86 and rebuild
-
-   ![TargetPlatform](images/TargetPlatform.png)
-
-2. Or, use the build.ps1 script
-   a. By default, this script will build x64 installers
-   b. You can optionally specify 86 or 64 on the command line and build just the desired version, e.g.
-
-   C:\Github\OneMore> .\build.ps1 86
+* `.\build.ps1 86` - builds just the x86 installer
+* `.\build.ps1 64` - builds just the x64 installer
+* `.\build.ps1 -both` - builds both the x86 and the x64 installers
 
 Prior to running build.ps1, you must first configure your machine to enable VS to build vdproj projects
 from the command line. It only needs to be run once on your machine (or after a reinstall or upgrade of VS)
 
 From an administrative PowerShell prompt:
 
-    .\build.ps1 -prep
+    `.\build.ps1 -prep`
 
 ## A Note on Debugging OneMore
 
