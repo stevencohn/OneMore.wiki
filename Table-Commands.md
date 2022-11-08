@@ -98,3 +98,9 @@ in which case it will look for checkbox tags in each cell and will ignore all ot
 the cells; or it can be a simple string match such as `abc` and note that quotes are not allowed.
 Additionally, three operators are allowed for numeric and string matches: `<`, `>`, and `!`, again
 quotes are not allowed.
+
+## Table Styles
+OneMore brings table styling to OneNote, similar to what's been available in Word and Excel for many years.
+There are a number of predefined styles including a multi-color theme because, well, why not!?
+
+
