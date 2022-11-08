@@ -44,7 +44,7 @@ Note, you may notice the OneNote windows flashing once when this command is run.
 ## Split Table
 Splits the current table starting at the row containing the input cursor. Optionally, the header can be duplicated in the new table and columns in both can be fixed to their current widths so the two tables remain aligned.
 
-# Formula Commands
+## Formula Commands
 
 OneNote lets you insert an Excel table on a page or convert a table to an Excel object. This is
 convenient if you want complicated formulas and charts... and you have Excel installed! But what
