@@ -89,6 +89,13 @@ The default timeout - time allotted in which a plugin must complete - is 15 seco
 can change that by entering the number of seconds into the Timeout field. If set to zero
 then the timeout is set to one hour.
 
+The following environment variables are set when calling a plugin.
+
+* PLUGIN_CREATE - set to true when the _Create as new page_ option is checked
+* PLUGIN_PAGENAME - specifies the name of the page to create or update
+* PLUGIN_ASCHILD - set to true when the _Create as child_ option is checked
+* PLUGIN_SKIPLOCK - set to true when the _Skip locked sections_ option is checked
+
 The OneNote page schema is defined in the 0336.OneNoteApplication_2013.xsd file in the Properties folder of the project repo.
 
 ## Replay Last Command
