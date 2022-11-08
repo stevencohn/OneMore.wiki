@@ -88,9 +88,9 @@ you put them.
 The Delete command will remove a formula from the selected cell(s) but retain the values displayed
 in those cell.
 
-## Functions
+### Functions
 
-### countif(_range_, _criteria_)
+#### countif(_range_, _criteria_)
 Counts the number of values in the given range that match the specified criteria. The _range_ can be a
 simple math formula such as `123` or `22.5 * pi` or it could be a cell range such as `a2:a7`.
 The _criteria_ can be a numeric value such as `123` or `45.66`; it can be a boolean, `true` or `false`,
