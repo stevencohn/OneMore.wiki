@@ -21,6 +21,10 @@ this link will insert a hyperlink as a formatted breadcrumb.
 ## Create Pages from List
 Generates pages in the current section from a list of page names where the list could be a bulleted list, a numbered list, a column from a table, the first column from an embedded spreadsheet, or OCR text from an embedded image.
 
+## Duplicate Page
+Duplicates the current page and inserts the copy immediately following it within the section.
+This is also available from the Page context menu.
+
 ## Expand Outlining
 Expands all headings with indented content.
 
