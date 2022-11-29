@@ -35,7 +35,7 @@ be pasted into another application that understand markdown such as Obsidian.
 Increases the font size of all text on the entire page. To increase the font size of selected text, use the built-in OneNote shortcut Ctrl+Shift+>
 
 ## Decrease Font Size (Ctrl + Alt + Minus)
-Decreases the font size of all text on the entire page. To decrease the font size of selected text, use the built-in OneNote shortcut Ctrl+Shift+<
+Decreases the font size of all text on the entire page; note that text will not be made smaller than 6pt. To decrease the font size of selected text, use the built-in OneNote shortcut Ctrl+Shift+<
 
 ## To UPPERCASE (Ctrl + Shift + Alt + U)
 Converts the selected text to uppercase.
