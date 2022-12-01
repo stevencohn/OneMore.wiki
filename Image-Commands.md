@@ -32,3 +32,7 @@ The opacity, brightness, contrast, saturation, and stylize adjustments will also
 the storage model of the image, overwriting the original.
 
 > <img src="images/ResizeImageDialog.png" width="568" />
+
+## Open Image With
+Available from the image context menu, this opens the selected image in an external image
+viewer/editor. By default, this is MS Paint. This can be customized in the Settings General page.
