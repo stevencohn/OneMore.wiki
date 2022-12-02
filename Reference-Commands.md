@@ -1,7 +1,3 @@
-Adding footnotes to a OneNote page seems somehow redundant but consider how often OneNote
-is used for research and then used to copy/paste content into Word or print as PDF... yeah,
-you get it then.
-
 ## Add Footnote (Ctrl + Alt + F)
 You can add a footnote anywhere on the page and a reference label is inserted at the current
 cursor location and a footnote is added to the bottom of the page. You can then edit the
