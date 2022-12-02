@@ -1,12 +1,17 @@
 # Bi-Directional Linking
+Create a bi-directional link between two selected words or phrases, either across pages or on the same page.
+This makes it easy to navigate back and forth between to points in your content. This is invoked as two
+commands, the first to mark the first word or phrase and the second to select and create the link with the
+second words or phrase.
 
 ## Start Bidirectional Link
-This is step of two in creating a bidirectional link between phrases on two pages or phrases in
-separate paragraphs on a single page. Select a word or phrase in a one paragraph as an anchor point
-and run Start Bidirectional Link. Complete the linking by running the Finish Bidirectional Link command
+Select a word or phrase in a one paragraph as an anchor point and run Start Bidirectional Link.
+Complete the linking by running the Finish Bidirectional Link command.
 
 ## Finish Bidirectional Link
-This is step two of two in creating a bidirectional link between phrases on two pages or phrases in separate paragraphs on a single page. Once an anchor is set using the Start Bidirectional Link command, select a second word or phrase in a one paragraph on a second page or in a different paragraph than the anchor and run Finish Bidirectional Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
+Once an anchor is set using the Start Bidirectional Link command, select a second word or phrase within
+a different paragraph on the same page or a within a paragraph on a different page and run Finish Bidirectional
+Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
 
 # Footnotes
 Footnote are limited to on-page references. OneMore keeps track of footnotes and will automatically
@@ -33,6 +38,8 @@ This is useful when moving content up or down the page.
 ## Remove Footnote (Ctrl + Shift + F)
 And if you no longer want a footnote, place the cursor over the label or over the footnote
 text at the bottom of the page and click the *Remove footnote* command. Voila!
+
+# Additional Reference Commands
 
 ## Create Page Map
 Generates a report showing all pages that contain links to other pages. This can be
