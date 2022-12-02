@@ -13,6 +13,22 @@ Once an anchor is set using the Start Bidirectional Link command, select a secon
 a different paragraph on the same page or a within a paragraph on a different page and run Finish Bidirectional
 Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
 
+## Link References To This Page
+This is an automated approach to bidirectional linking that discovers all mentions of the title of the current
+page on other pages and creates bi-directional reference links between the two. Also, a _Linked References_ paragraph
+is appended to this page with links back to all referring pages. If the current page title has a date prefix of
+the form yyyy-mm-dd then that is ignored and the remainder of the title is used to search for back references.
+
+Clicking the [Refresh] link next to the _Linked References_ title will rescan pages and rebuild the paragraph.
+
+This uses the built-in OneNote search engine. This engine is notoriously inaccurate. If you know there are 
+pages that reference this page but they are not included in the _Linked References_ section then consider 
+either [rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
+
+## Refresh Page References
+Updates all pages in scope that reference the current page, refreshing the displayed
+title of the current page with any changes made after the initial hyperlinks were set.
+
 # Footnotes
 Footnote are limited to on-page references. OneMore keeps track of footnotes and will automatically
 reorder them to keep them numbered sequentially from the top of the page. If you delete a footnote,
@@ -59,17 +75,6 @@ The _Update Embedded Pages_ command will refresh and resynchronize the content o
 
 ## Insert QR Code
 Converts selected text to a QR code and inserts the QR image into a new paragraph following the selected text. QR codes provide a convenient way to share passwords, Web addresses, any other data (up to 2000 characters).
-
-## Link References To This Page
-Finds all pages that mention the title of the current page and creates bi-directional reference links between this page and pages that reference it. All instances of the page title on referring pages are converted to hyperlinks back to this page and a _Linked References_ paragraph is appended to this page with links back to all referring pages. If the current page title has a date prefix of the form yyyy-mm-dd then that is ignored and the remainder of the title is used to search for back references.
-
-Clicking the [Refresh] link next to the _Linked References_ title will rescan pages and rebuild the paragraph.
-
-This uses the built-in OneNote search engine. This engine is notoriously inaccurate. If you know there are pages that reference this page but they are not included in the _Linked References_ section then consider either [rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
-
-## Refresh Page References
-Updates all pages in scope that reference the current page, refreshing the displayed
-title of the current page with any changes made after the initial hyperlinks were set.
 
 ## Replace URLs with Images
 Replaces all or selected hyperlinked URLs that reference online images with those referred image. If the image cannot be downloaded, no changes are made. This will only affect URLs where you can read the Web address on the page; it skips URLs where the text differs from the actual address.
