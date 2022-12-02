@@ -26,8 +26,9 @@ pages that reference this page but they are not included in the _Linked Referenc
 either [rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
 
 ## Refresh Page References
-Updates all pages in scope that reference the current page, refreshing the displayed
-title of the current page with any changes made after the initial hyperlinks were set.
+After changing the name of a page which is referenced by other pages, this command will
+update those referring pages in scope with the new title of the current page. This refreshes
+those hyperlinked titles after the initial hyperlinks were set.
 
 # Footnotes
 Footnote are limited to on-page references. OneMore keeps track of footnotes and will automatically
