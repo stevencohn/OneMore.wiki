@@ -28,9 +28,9 @@ either using the _Include unindexed pages_ options or
 [rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
 
 ## Refresh Page References
-After changing the name of a page which is referenced by other pages, this command will
-update those referring pages in scope with the new title of the current page. This refreshes
-those hyperlinked titles after the initial hyperlinks were set.
+After changing the name of a page that is referenced by other pages, this command will
+update the hyperlinked text on those referring pages with the new title of the current page.
+See the note above about the OneNote search engine.
 
 # Footnotes
 Footnote are limited to on-page references. OneMore keeps track of footnotes and will automatically
