@@ -14,16 +14,18 @@ a different paragraph on the same page or a within a paragraph on a different pa
 Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
 
 ## Link References To This Page
-This is an automated approach to bidirectional linking that discovers all mentions of the title of the current
-page on other pages and creates bi-directional reference links between the two. Also, a _Linked References_ paragraph
-is appended to this page with links back to all referring pages. If the current page title has a date prefix of
-the form yyyy-mm-dd then that is ignored and the remainder of the title is used to search for back references.
+This is an automated approach to bidirectional linking based on the title of a page. It discovers all mentions of
+the title of the current page on other pages and creates bi-directional reference links between the two. 
+Also, a _Linked References_ index is appended to this page with links back to all referring pages. 
+If the current page title has a date prefix of the form yyyy-mm-dd then that is ignored and the remainder of 
+the title is used to search for back references.
 
-Clicking the [Refresh] link next to the _Linked References_ title will rescan pages and rebuild the paragraph.
+Clicking the [Refresh] link next to the _Linked References_ index will rescan pages and rebuild the paragraph.
 
 This uses the built-in OneNote search engine. This engine is notoriously inaccurate. If you know there are 
-pages that reference this page but they are not included in the _Linked References_ section then consider 
-either [rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
+pages that reference this page but they are not included in the _Linked References_ index then consider 
+either using the _Include unindexed pages_ options or 
+[rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
 
 ## Refresh Page References
 After changing the name of a page which is referenced by other pages, this command will
