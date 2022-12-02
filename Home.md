@@ -18,8 +18,8 @@ _Click an image to enlarge_
 
 ### Minimum Prerequisites
 * Windows 10, Windows 11 is preferred with references to recent WebView2 DLL
-* Microsoft Visual Studio 2012, C# 9
-* Microsoft Visual Studio 2012 Installer Projects extension
+* Microsoft Visual Studio 2022, C# 9
+* Microsoft Visual Studio 2022 Installer Projects extension
 * .NET Framework 4.8
 * Microsoft OneNote 2016 32-bit or 64-bit (should also work with OneNote 2013)
 
