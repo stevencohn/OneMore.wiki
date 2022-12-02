@@ -1,3 +1,18 @@
+# Bi-Directional Linking
+
+## Start Bidirectional Link
+This is step of two in creating a bidirectional link between phrases on two pages or phrases in
+separate paragraphs on a single page. Select a word or phrase in a one paragraph as an anchor point
+and run Start Bidirectional Link. Complete the linking by running the Finish Bidirectional Link command
+
+## Finish Bidirectional Link
+This is step two of two in creating a bidirectional link between phrases on two pages or phrases in separate paragraphs on a single page. Once an anchor is set using the Start Bidirectional Link command, select a second word or phrase in a one paragraph on a second page or in a different paragraph than the anchor and run Finish Bidirectional Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
+
+# Footnotes
+Footnote are limited to on-page references. OneMore keeps track of footnotes and will automatically
+reorder them to keep them numbered sequentially from the top of the page. If you delete a footnote,
+it again will renumber the remaining footnotes so there are no numbering gaps.
+
 ## Add Footnote (Ctrl + Alt + F)
 You can add a footnote anywhere on the page and a reference label is inserted at the current
 cursor location and a footnote is added to the bottom of the page. You can then edit the
@@ -10,6 +25,14 @@ of a footnote or back up again to the content that references a particular footn
 
 Note also that you cannot use hard carriage returns within the text of a footnote (Enter).
 Instead, use soft carriage returns (Shift+Enter) to insert line breaks and empty lines.
+
+## Refresh Footnotes
+Refreshes all footnote references on the page so their numbers are sequential on the page. 
+This is useful when moving content up or down the page.
+
+## Remove Footnote (Ctrl + Shift + F)
+And if you no longer want a footnote, place the cursor over the label or over the footnote
+text at the bottom of the page and click the *Remove footnote* command. Voila!
 
 ## Create Page Map
 Generates a report showing all pages that contain links to other pages. This can be
@@ -27,9 +50,6 @@ Note that this will only embed the first outline on the page; outlines are the b
 
 The _Update Embedded Pages_ command will refresh and resynchronize the content of all embedded pages on the current page.
 
-## Finish Bidirectional Link
-This is step two of two in creating a bidirectional link between phrases on two pages or phrases in separate paragraphs on a single page. Once an anchor is set using the Start Bidirectional Link command, select a second word or phrase in a one paragraph on a second page or in a different paragraph than the anchor and run Finish Bidirectional Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
-
 ## Insert QR Code
 Converts selected text to a QR code and inserts the QR image into a new paragraph following the selected text. QR codes provide a convenient way to share passwords, Web addresses, any other data (up to 2000 characters).
 
@@ -40,21 +60,9 @@ Clicking the [Refresh] link next to the _Linked References_ title will rescan pa
 
 This uses the built-in OneNote search engine. This engine is notoriously inaccurate. If you know there are pages that reference this page but they are not included in the _Linked References_ section then consider either [rebuilding the Windows Search index or deleting the OneNote cache](Troubleshooting#search-is-flaky).
 
-## Refresh Footnotes
-Refreshes all footnote references on the page so their numbers are sequential on the page. 
-This is useful when moving content up or down the page.
-
 ## Refresh Page References
 Updates all pages in scope that reference the current page, refreshing the displayed
 title of the current page with any changes made after the initial hyperlinks were set.
-
-## Remove Footnote (Ctrl + Shift + F)
-And if you no longer want a footnote, place the cursor over the label or over the footnote
-text at the bottom of the page and click the *Remove footnote* command. Voila!
-
-OneMore keeps track of footnotes and will automatically reorder them to keep them numbered
-sequentially from the top of the page. If you delete a footnote, it again will renumber
-the remaining footnotes so there are no gaps. Pretty slick, huh?
 
 ## Replace URLs with Images
 Replaces all or selected hyperlinked URLs that reference online images with those referred image. If the image cannot be downloaded, no changes are made. This will only affect URLs where you can read the Web address on the page; it skips URLs where the text differs from the actual address.
@@ -68,6 +76,3 @@ your changes.
 For example, given this URL on a OneNote page: [https://github.com/](https://github.com/)
 
 it would be replaced with its hyperlinked title: [GitHub](https://github.com)
-
-## Start Bidirectional Link
-This is step of two in creating a bidirectional link between phrases on two pages or phrases in separate paragraphs on a single page. Select a word or phrase in a one paragraph as an anchor point and run Start Bidirectional Link. Complete the linking by running the Finish Bidirectional Link command
