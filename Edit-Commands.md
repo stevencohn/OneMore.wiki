@@ -44,7 +44,7 @@ Converts the selected text to uppercase.
 Converts the selected text to lowercase.
 
 ## To Title Case
-Converts the selected text to title case using the [API guidelines](https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case) for title casing
+Converts the selected text to title case using the [APA guidelines](https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case) for title casing
 
 ## Enable Spell Check
 Enables spell checking on the current page or for the selected text by
