@@ -17,8 +17,8 @@ Link. The anchor phrase is hyperlinked to the final phrase and vice versa.
 This is an automated approach to bidirectional linking based on the title of a page. It discovers all mentions of
 the title of the current page on other pages and creates bi-directional reference links between the two. 
 Also, a _Linked References_ index is appended to this page with links back to all referring pages. 
-If the current page title has a date prefix of the form yyyy-mm-dd then that is ignored and the remainder of 
-the title is used to search for back references.
+If the current page title is prefaced with emojis or has a date prefix of the form yyyy-mm-dd then those
+parts are ignored and the remainder of the title is used to search for back references.
 
 Clicking the [Refresh] link next to the _Linked References_ index will rescan pages and rebuild the paragraph.
 
