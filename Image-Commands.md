@@ -33,6 +33,10 @@ the storage model of the image, overwriting the original.
 
 > <img src="images/ResizeImageDialog.png" width="568" />
 
+With a page that contains only background images, such as one created by importing slides
+from a PowerPoint deck, you must first select the image or images you want to select.
+The Resize and Adjust command does not include background images by default.
+
 ## Open Image With
 Available from the image context menu, this opens the selected image in an external image
 viewer/editor. By default, this is MS Paint. This can be customized in the Settings General page.
