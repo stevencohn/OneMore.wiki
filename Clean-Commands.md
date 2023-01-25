@@ -25,7 +25,7 @@ or more similar they are.
 
 _Note that deep analysis on a large notebook or across large pages may take minutes!_
 
-## Remove Empty Paragraph and Headers
+## Remove Empty Lines
 Removes empty headings with no content and "extra" empty lines between paragraphs, e.g.,
 two or more lines compressed down to one line.
 
