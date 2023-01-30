@@ -119,3 +119,21 @@ See also OneNote's
 |  | Show XML | Ctrl + Shift + Alt + X |
 
 <sup>1</sup>Disabled for FIGS and UK input keyboards
+
+## Use of Online Services by OneMore
+OneMore uses the following remote services to implement some of its commands.
+
+* Edit/Pronunciate
+   * Sends selected text to this service to convert to _ruby text_ form
+   * [The Free Dictionary API](https://dictionaryapi.dev/) - https://api.dictionaryapi.dev/api/v2/entries/{0}/{1}
+* Favorites/OneNote Keyboard Shortcuts
+   * Downloads a Zip file containing a predefined .one page
+   * https://github.com/stevencohn/OneMore/raw/main/Templates/OneNote_Keyboard_Shortcuts.zip
+* Search Engines
+   * Any custom search engines that you specify in the Search Engines settings
+* About/Update
+   * Discover and download new OneMore releases
+   * https://api.github.com/repos/stevencohn/onemore/releases/latest
+* _OneMore Installer_
+   * Download the WebView2 Evergreen Bootstrap installer
+   * https://go.microsoft.com/fwlink/p/?LinkId=2124703
