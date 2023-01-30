@@ -129,6 +129,9 @@ OneMore uses the following remote services to implement some of its commands.
 * Favorites/OneNote Keyboard Shortcuts
    * Downloads a Zip file containing a predefined .one page
    * https://github.com/stevencohn/OneMore/raw/main/Templates/OneNote_Keyboard_Shortcuts.zip
+* Images/Draw PlantUML
+   * Sends selected PlantUML text to this service to convert to an image, see [FAQ here](https://plantuml.com/faq)
+   * PlantUML.NET [PlantUMLSettings.cs](https://github.com/KevReed/PlantUml.Net/blob/d49cb4cc95b3ab0539d52d2d89421dd8ba7d476b/src/PlantUmlSettings.cs#L49)
 * Search Engines
    * Any custom search engines that you specify in the Search Engines settings
 * About/Update
