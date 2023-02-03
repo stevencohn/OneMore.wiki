@@ -39,3 +39,16 @@ Starts and opens a visual timer. This small window will first appear in the uppe
 > ![Timer](images/TimerWindow.png)
 
 The current value shown in the timer window can easily be inserted into the body of the open page by using the Insert Timer command.
+
+## Show XML
+
+Developing OneMore meant reverse-engineering the way Microsoft built OneNote. And it's XML
+schema reference documentation was only half the picture. This editor became invaluable
+while trying to decipher the behavior and how OneNote manages its page content. This is
+bound to the key sequence Ctrl+Shift+Alt+X
+
+> ![XML Dialog](images/XmlDialog.jpg)
+
+Warning: the following may cause data loss. Only updates temporary pages used for testing!
+The Update button is disabled by default. In order to enable it, you must uncheck both
+the _Hide edited-by attributes..._ checkbox and the _Remove LF from CDATA_ checkbox.
