@@ -108,13 +108,3 @@ that silently; you'll still need to respond to the dialog.
 
 There are a few commands that cannot be replayed: manage favorites, manage snippets, manage plugins,
 and the settings dialog.
-
-## Show XML
-
-Developing OneMore meant reverse-engineering the way Microsoft built OneNote. And it's XML
-schema reference documentation was only half the picture. This editor became invaluable
-while trying to decipher the behavior and how OneNote manages its page content. This is
-bound to the key sequence Ctrl+Shift+Alt+X
-
-> ![XML Dialog](images/XmlDialog.jpg)
-
