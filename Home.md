@@ -120,8 +120,9 @@ See also OneNote's
 
 <sup>1</sup>Disabled for FIGS and UK input keyboards
 
-## Use of Online Services by OneMore
-OneMore uses the following remote services to implement some of its commands. No information whatsoever is sent to these services beyond what you explicitly specify on each request; e.g. a selected phrase to convert to ruby text or a selected PlantUML text to convert to an image.
+## Online Services Used by OneMore
+OneMore uses the following online services within some of its commands. No information whatsoever is sent to these services beyond what you explicitly specify on each request. No personal information is shared. No
+information regarding your OneNote notebook structure is shared; e.g. a selected phrase to convert to ruby text or a block of selected PlantUML text to convert to an image.
 
 * Edit/Pronunciate
    * Sends selected text to this service to convert to _ruby text_ form
