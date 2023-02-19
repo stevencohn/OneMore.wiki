@@ -16,13 +16,6 @@ OneMore is an add-in for Microsoft OneNote 2019/2021 that adds powerful yet simp
 | ![screenshot](images/Screenshot.png) | ![Calendar](images/Calendar.png) |
 _Click an image to enlarge_
 
-### Minimum Prerequisites
-* Windows 10, Windows 11 is preferred with references to recent WebView2 DLL
-* Microsoft Visual Studio 2022, C# 9
-* Microsoft Visual Studio 2022 Installer Projects extension
-* .NET Framework 4.8
-* Microsoft OneNote 2016 32-bit or 64-bit (should also work with OneNote 2013)
-
 Tested recently with Windows 11 22H2 (22621.819), VS2022, and OneNote 2021/O365
 
 ### How to Install
