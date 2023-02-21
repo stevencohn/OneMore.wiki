@@ -1,4 +1,4 @@
-- ### [[Home]]
-- ### Old Wiki Pages
-  - ### [[Home-old]]
-  - ### [[Clean-Commands]]
+### [[Home]]
+### Old Wiki
+  - [[Home-old]]
+  - [[Clean-Commands]]
