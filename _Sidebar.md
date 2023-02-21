@@ -1,4 +1,4 @@
-- Home
+- [[Home]]
 - Old Wiki Pages
   - [Home-old]
   - [Clean-Commands]
